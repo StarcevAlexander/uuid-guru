@@ -1,0 +1,13 @@
+[package]
+name = "uuid-guru"
+version = "0.1.0"
+edition = "2024"
+description = "UUID parsing, formatting and generation for Rust - canonical and braced/urn forms, hyphenated and simple formats, validation, nil and max UUIDs, timestamp-based v7 and random v4 with a xorshift PRNG. Zero dependencies."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/StarcevAlexander/uuid-guru"
+homepage = "https://github.com/StarcevAlexander/uuid-guru"
+readme = "README.md"
+keywords = ["uuid", "guid", "identifier", "unique-id", "id"]
+categories = ["data-structures"]
+
+[dependencies]
